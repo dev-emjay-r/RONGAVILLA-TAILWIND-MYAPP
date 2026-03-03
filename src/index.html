@@ -6,6 +6,11 @@
     <title>MyApp - Rongavilla</title>
     <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon" />
     <link href="./output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <script src="../js/theme-init.js"></script>
   </head>
   <body>
@@ -21,7 +26,7 @@
               src="../images/apple-touch-icon.webp"
               alt="logo"
             />
-            <span class="text-xl font-bold ">MyApp</span>
+            <span class="text-xl font-bold">MyApp</span>
           </div>
           <!-- Nav -->
           <nav class="headerNav">
@@ -63,30 +68,643 @@
           </div>
           <!-- details -->
           <div>
-            <span class="uppercase text-blue-600 font-bold">About our program</span>
+            <span class="uppercase text-blue-600 font-bold"
+              >About our program</span
+            >
             <h2 class="title">We Deliver Innovative Solutions</h2>
-            <p class="mb-6 ">
+            <p class="mb-6">
               Founded in 2025, we help businesses transform their ideas into
               reality through cutting-edge technology and expert consulting
               services. Our team of 50+ professionals delivers measurable
               results.
             </p>
             <!-- Buttons -->
-             <ul class="flex flex-col gap-4 md:flex-row">
+            <ul class="flex flex-col gap-4 md:flex-row">
               <li><a class="btn btn--blue" href="#">Learn More</a></li>
               <li><a class="btn btn--gray" href="#">Contact Us</a></li>
-             </ul>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Services -->
-     <section class="pt-36 pb-12 ">
+    <section class="py-12 md:py-20" id="services">
+      <div class="container">
+        <!-- title -->
+        <div class="text-center mb-12">
+          <h2 class="title">Our Web Services</h2>
+          <p>Professional solutions tailored to boost your online presence</p>
+        </div>
+        <!-- Wrapper -->
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- cards -->
 
-     </section>
+          <!-- Card 1 -->
+          <div class="card">
+            <img
+              src="../images/card-icon-web-development.webp"
+              alt="web development"
+            />
+            <h3>Web Development</h3>
+            <p>
+              Custom websites built with modern frameworks like Next.js and
+              React for optimal performance.
+            </p>
+            <a href="#">View Packages &rarr;</a>
+          </div>
+          <!-- Card 2 -->
+          <div class="card">
+            <img src="../images/card-icon-ui-ux-design.webp" alt="ui ux" />
+            <h3>UI/UX Design</h3>
+            <p>
+              Beautiful interfaces designed to convert visitors with strategic
+              user experience flows.
+            </p>
+            <a href="#">See Portfolio &rarr;</a>
+          </div>
+          <!-- Card 3 -->
+          <div class="card">
+            <img
+              src="../images/card-icon-seo-optimization.webp"
+              alt="seo optimization"
+            />
+            <h3>SEO Optimization</h3>
+            <p>
+              Increase your visibility on search engines with our data-driven
+              SEO strategies.
+            </p>
+            <a href="#">Get Audit &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-12 md:py-20">
+      <div class="container">
+        <!-- Wrapper -->
+        <div class="grid grid-cols-1 gap-12 items-center lg:grid-cols-2">
+          <img
+            class="rounded-xl shadow-md object-cover"
+            src="../images/about-home.webp"
+            alt="2 people working together"
+          />
+          <!-- details -->
+          <div>
+            <!-- Title -->
+            <h2 class="title">About our company</h2>
+            <!-- Statement -->
+            <p class="mb-6">
+              Founded in 2025, we help businesses transform their ideas into
+              reality through cutting- edge technology and expert consulting
+              services. Our team of 50+ professionals delivers measurable
+              results.
+            </p>
+            <!-- Checklist -->
+            <ul>
+              <!-- 1 -->
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check-icon lucide-check"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <p>10+ years combined industry experience</p>
+              </li>
+              <!-- 2 -->
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check-icon lucide-check"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <p>50+ successful projects delivered</p>
+              </li>
+              <!-- 3 -->
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check-icon lucide-check"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <p>Client-focused approach with 24/7 support</p>
+              </li>
+            </ul>
+            <!-- Button -->
+            <a href="#" class="btn btn--blue">Learn more about us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonial" class="py-12 md:py-20">
+      <div class="container">
+        <h2 class="title text-center">Client Testimonials</h2>
+        <!-- Wrapper -->
+        <div class="max-w-3xl mx-auto">
+          <div class="testimonialSlider">
+            <!-- Item 1 -->
+            <div class="testimonialItem">
+              <img src="../images/testimonials-1.webp" alt="Sarah Johnson" />
+              <p>
+                "The team delivered our project ahead of schedule with
+                exceptional quality. Our online sales increased by 120% within
+                three months!"
+              </p>
+              <h6>Sarah Johnson</h6>
+              <small>Marketing Director, TechCorp</small>
+            </div>
+            <!-- Item 2 -->
+            <div class="testimonialItem">
+              <img src="../images/testimonials-2.webp" alt="Michael Chen" />
+              <p>
+                "From design to deployment, their attention to detail was
+                impressive. They became true partners in our digital
+                transformation journey."
+              </p>
+              <h6>Michael Chen</h6>
+              <small>CEO, StartupHub</small>
+            </div>
+            <!-- Item 3 -->
+            <div class="testimonialItem">
+              <img src="../images/testimonials-3.webp" alt="Emma Rodriguez" />
+              <p>
+                "Their SEO strategy tripled our organic traffic in 6 months.
+                We've seen a dramatic improvement in lead quality and conversion
+                rates."
+              </p>
+              <h6>Emma Rodriguez</h6>
+              <small>CMO, GrowthSolutions</small>
+            </div>
+          </div>
+          <!-- Controls -->
+          <div id="controls" class="relative">
+            <a href="#" class="prev">
+              <div class="absolute bottom-40 -left-5 -translate-y-1/2 z-30">
+                <button
+                  class="bg-white shadow-md size-10 rounded-full text-black/90 text-2xl cursor-pointer"
+                >
+                  &lt;
+                </button>
+              </div>
+            </a>
+            <a href="#" class="next">
+              <div class="absolute bottom-40 -right-5 -translate-y-1/2">
+                <button
+                  class="bg-white shadow-md size-10 rounded-full text-black/90 text-2xl cursor-pointer"
+                >
+                  &gt;
+                </button>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- Controls -->
+        <div class="tns-nav">
+          <button></button><button></button><button></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="py-12 md:py-20">
+      <div class="container">
+        <!-- Wrapper -->
+        <div class="max-w-200 mx-auto">
+          <h2 class="title text-center">Events</h2>
+          <!-- Links -->
+          <div
+            class="flex gap-5 justify-center text-center p-5 bg-blue-500 rounded-2xl mb-10"
+          >
+            <h6 class="eventTab active" id="tabs-1">Upcoming</h6>
+            <h6 class="eventTab" id="tabs-2">Past</h6>
+            <h6 class="eventTab" id="tabs-3">Featured</h6>
+          </div>
+          <!-- Content -->
+          <div>
+            <!-- item 1-->
+            <div class="eventItem active" id="tabs-1-detail">
+              <div class="eventItemWrap">
+                <!-- 1 -->
+                <div class="eventCard">
+                  <h5>Digital Transformation Webinar – March 15, 2026</h5>
+                  <p>
+                    Learn the latest strategies in digital transformation for
+                    businesses of all sizes.
+                  </p>
+                </div>
+                <!-- 2 -->
+                <div class="eventCard">
+                  <h5>UI/UX Workshop – April 10, 2026</h5>
+                  <p>
+                    Hands-on session for creating user-friendly web interfaces.
+                  </p>
+                </div>
+                <!-- 3 -->
+                <div class="eventCard">
+                  <h5>SEO Strategy Bootcamp – May 5, 2026</h5>
+                  <p>
+                    Master the latest SEO techniques to boost online visibility.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- item 2-->
+            <div class="eventItem" id="tabs-2-detail">
+              <div class="eventItemWrap">
+                <!-- 1 -->
+                <div class="eventCard">
+                  <h5>StartupHub Launch Event – Jan 2026</h5>
+                  <p>
+                    Showcased our latest project success stories with livedemos.
+                  </p>
+                </div>
+                <!-- 2 -->
+                <div class="eventCard">
+                  <h5>TechCorp Annual Meetup – Feb 2026</h5>
+                  <p>
+                    Shared insights on web development and marketing strategies.
+                  </p>
+                </div>
+                <!-- 3 -->
+                <div class="eventCard">
+                  <h5>SEO Optimization Seminar – Dec 2025</h5>
+                  <p>
+                    Educational session on improving search engine performance.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- item 3-->
+            <div class="eventItem" id="tabs-3-detail">
+              <div class="eventItemWrap">
+                <!-- 1 -->
+                <div class="eventCard">
+                  <h5>AI-Powered Analytics Webinar – March 2026</h5>
+                  <p>
+                    Exclusive session on integrating AI into business analytics.
+                  </p>
+                </div>
+                <!-- 2 -->
+                <div class="eventCard">
+                  <h5>Client Success Spotlight – Jan 2026</h5>
+                  <p>
+                    Celebrating our clients’ digital achievements with
+                    interactive demos.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contact" class="py-12 md:py-20 text-black/80 dark:text-white/80">
+      <div class="container">
+        <h2 class="title text-center">Get in Touch</h2>
+        <!-- Wrapper -->
+        <div class="flex flex-col gap-10 md:flex-row mt-12">
+          <!-- Details -->
+          <div id="contactDetails" class="rounded-2xl bg-gray-50 p-6 mb-12 dark:bg-gray-800 p-8 h-fit md:w-1/2">
+            <h5>Our Office</h5>
+            <!-- Location -->
+            <ul class="contactDetail">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-map-pin-icon lucide-map-pin"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </li>
+              <li>
+                <h6>Address</h6>
+                <p>123 Business Avenue</p>
+                <p>San Francisco, CA 94107</p>
+              </li>
+            </ul>
+            <!-- Phone -->
+            <ul class="contactDetail">
+              <li>
+                <!-- Phone -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-phone-icon lucide-phone"
+                >
+                  <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                  />
+                </svg>
+              </li>
+              <li>
+                <h6>Phone</h6>
+                <p>+1 (555) 123-4567</p>
+              </li>
+            </ul>
+            <!-- Email -->
+            <ul class="contactDetail">
+              <li>
+                <!-- Envelope -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-mail-icon lucide-mail"
+                >
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                </svg>
+              </li>
+              <li>
+                <h6>Email</h6>
+                <p>hello@myapp.com</p>
+              </li>
+            </ul>
+            <h6 class="mb-6">Business Hours</h6>
+            <ul class="contactHours">
+              <li><p>Monday - Friday</p></li>
+              <li><p>9:00am - 5:00pm</p></li>
+            </ul>
+            <ul class="contactHours">
+              <li><p>Saturday</p></li>
+              <li><p>10:00am - 2:00pm</p></li>
+            </ul>
+            <ul class="contactHours">
+              <li><p>Sunday</p></li>
+              <li><p>Closed</p></li>
+            </ul>
+          </div>
+          <!-- Forms -->
+          <div id="contactForms" class="rounded-2xl bg-gray-50 p-6 mb-12 dark:bg-gray-800 p-8 h-fit md:w-1/2">
+            <form action="" class="flex flex-col">
+              <!-- full name -->
+              <div class="contactInput">
+                <label for="full-name">Full Name</label>
+                <input type="text" name="full-name">
+              </div>
+              <!-- Email -->
+              <div class="contactInput">
+                <label for="email">Email Address</label>
+                <input type="text" name="email">
+              </div>
+              <!-- Message -->
+              <div class="contactInput">
+                <label for="Message">Message</label>
+                <textarea rows="4" name="Message"> </textarea>
+              </div>
+              <input type="button" value="Send a message" class="btn btn--blue" id="btnSubmit">
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gray-800 pt-12 pb-2" id="footer">
+      <div class="container">
+        <!-- Wrapper -->
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 border-b-white/20 border-b">
+          <!-- 1 - Logo -->
+           <div>
+            <!-- AppLogo -->
+            <div class="flex items-center gap-2"
+            ><img src="../images/apple-touch-icon.webp" alt="" class="size-8">
+            <span class="text-xl font-black text-white">MyApp</span></div>
+            <!-- Statement -->
+            <p class="text-white/70 mt-4">
+              We create digital experiences that help businesses grow and succeed in the modern world.
+            </p>
+          </div>
+          <!-- 2 - Quick Link -->
+          <div>
+            <h5>Quick Links</h5>
+            <ul class="footerLink">
+              <li><a href="#">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contacts</a></li>
+            </ul>
+          </div>
+          <!-- 3 - Services -->
+           <div>
+            <h5>Services</h5>
+            <ul class="footerLink">
+              <li><a href="#services">web Development</a></li>
+              <li><a href="#services">UI/UX Design</a></li>
+              <li><a href="#services">SEO Optimization</a></li>
+            </ul>
+           </div>
+          <!-- 4- Contact us -->
+           <div>
+            <h5>Contact Us</h5>
+            <!-- Address -->
+            <ul class="footerContact">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#9ca3af"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-map-pin-icon lucide-map-pin"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </li>
+              <li>
+                <h6>Address</h6>
+                <p>123 Business Avenue</p>
+                <p>San Francisco, CA 94107</p>
+              </li>
+            </ul>
+            <!-- Phone -->
+            <ul class="footerContact">
+              <li>
+                <!-- Phone -->
+                 <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#9ca3af"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-phone-icon lucide-phone"
+                >
+                  <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                  />
+                </svg>
+              </li>
+              <li>
+                <h6>Phone</h6>
+                <p>+1 (555) 123-4567</p>
+              </li>
+            </ul>
+            <!-- Email -->
+            <ul class="footerContact">
+              <li>
+                <!-- Envelope -->
+               <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#9ca3af"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-mail-icon lucide-mail"
+                >
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                </svg>
+              </li>
+              <li>
+                <h6>Email</h6>
+                <p>hello@myapp.com</p>
+              </li>
+            </ul>
+           </div>
+        </div>
+        <!-- footer copyright / socials -->
+         
+        <div class="footerSocials">
+          <span>&copy; 2026 MyApp. All rights reserved</span>
+
+          <ul class="footerSocial">
+            <li><a href="#"> <svg
+                stroke="currentColor"
+                fill="currentColor"
+                stroke-width="0"
+                viewBox="0 0 512 512"
+                class="h-6 w-6"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"
+                ></path>
+              </svg></a></li>
+            <li><a href="#"> <svg
+                stroke="currentColor"
+                fill="currentColor"
+                stroke-width="0"
+                viewBox="0 0 512 512"
+                class="h-6 w-6"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"
+                ></path>
+              </svg></a></li>
+            <li><a href="#"> <svg
+                stroke="currentColor"
+                fill="currentColor"
+                stroke-width="0"
+                viewBox="0 0 448 512"
+                class="h-6 w-6"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                ></path>
+              </svg></a></li>
+            <li><a href="#"><svg
+                stroke="currentColor"
+                fill="currentColor"
+                stroke-width="0"
+                viewBox="0 0 448 512"
+                class="h-6 w-6"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+                ></path>
+              </svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
     <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
     <script src="../js/toggle-menu.js"></script>
     <script src="../js/toggle-theme.js"></script>
+    <script src="../js/slider.js"></script>
+    <script src="../js/tabs.js"></script>
   </body>
 </html>

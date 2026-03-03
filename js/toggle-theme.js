@@ -2,9 +2,9 @@ const toggleTheme = document.querySelector('#themeToggle');
 
 if(localStorage.theme === "dark"){
      toggleTheme.textContent = "☀️";
-     console.log("im batman");
 }
-toggleTheme.addEventListener("click",()=>{
+toggleTheme.addEventListener("click",(e)=>{
+    e.preventDefault();
     document.documentElement.classList.toggle("dark");
     if(document.documentElement.classList.contains("dark")) {
         localStorage.theme = "dark";
